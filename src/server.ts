@@ -23,18 +23,7 @@ app.get('/about', (_req: Request, res: Response) => {
 });
 
 app.use((_req: Request, res: Response) => {
-
-
-
-
-
-         
-  
-  
-  
-  
-  
-  res.status(404).send('Invalid route! Sorry!')
+  res.status(404).send('Invalid route! Sorry!');
 });
 
 const PORT = process.env.PORT;
